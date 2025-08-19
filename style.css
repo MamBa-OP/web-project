@@ -1,0 +1,79 @@
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.navbar-dark.bg-dark {
+    background-color: #212529 !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #f8f9fa !important;
+}
+
+.jumbotron {
+    background-color: #212529;
+    color: #f8f9fa;
+}
+
+.btn-dark {
+    background-color: #212529;
+    border-color: #212529;
+    color: #f8f9fa;
+}
+
+.btn-primary {
+    background-color: #212529;
+    border-color: #212529;
+    color: #f8f9fa;
+}
+
+.btn-success {
+    background-color: #212529;
+    border-color: #212529;
+    color: #f8f9fa;
+}
+
+.btn-dark:hover, .btn-primary:hover, .btn-success:hover {
+    background-color: #495057;
+    border-color: #495057;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    box-shadow: none; 
+}
+
+.job-card {
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-control {
+    border-color: #ced4da;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #212529;
+}
+
+.modal-content {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.modal-header {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+}
